@@ -119,6 +119,7 @@
 | [CheckLeaked](https://checkleaked.cc) | Проверка email, username или телефона на утечки |
 | [Sharetrace](https://github.com/soxoj/sharetrace) | Деанонимизация публичных ссылок-приглашений с 17 платформ (TikTok, Instagram, ChatGPT, Google Docs, GitHub, Notion, LinkedIn, Discord, Telegram и др.) |
 | [OsintCat](https://www.osintcat.net) | Проверка email на утечки данных |
+| [UserSearch](https://usersearch.com/) | Поиск по имени пользователя, email и телефону с премиальными OSINT-данными разных поставщиков; некоторые проверки имени доступны без аккаунта, полный доступ требует аккаунта, премиальные данные платные. |
 | [YaSeekerUltra](https://github.com/OSINT-mindset/YaSeekerUltra) | OSINT инструмент для получения информации о Yandex аккаунте по email или логину |
 
 ---
