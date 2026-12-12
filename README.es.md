@@ -120,6 +120,7 @@
 | [YaSeekerUltra](https://github.com/OSINT-mindset/YaSeekerUltra) | Herramienta OSINT para obtener información de cuentas Yandex por email o login |
 | [CheckLeaked](https://checkleaked.cc) | Verificar email, username o teléfono por filtraciones |
 | [OsintCat](https://www.osintcat.net) | Verificar email por filtraciones de datos |
+| [UserSearch](https://usersearch.com/) | Investigación de nombres de usuario, correos y teléfonos con datos OSINT prémium integrados; algunas consultas de usuario no requieren cuenta, el acceso completo requiere una cuenta y los datos prémium son de pago. |
 
 ---
 
