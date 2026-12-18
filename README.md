@@ -302,6 +302,7 @@
 | [Pixsy](https://www.pixsy.com) | Image usage monitoring |
 | [Surfface](https://surfface.com) | Face search from social networks |
 | [Picarta.ai](https://picarta.ai) | AI location identification by photo |
+| [SnapShrink](https://snapshrink-tools.pages.dev/remove-exif-location-from-iphone-photos) | View and strip EXIF/GPS metadata from photos 100% in the browser (Canvas re-encode), no upload, batch up to 60 |
 
 ---
 
